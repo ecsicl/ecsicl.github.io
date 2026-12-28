@@ -210,7 +210,7 @@ journal_papers:
     verified_url: "https://doi.org/10.1155/2012/593532"
 
 conference_papers:
-  - label: "AAAI'27"
+  - label: "AAAI'27 Oral"
     authors: "Luo, S., M. Liu, W. Shen, Y. Yu, S. Ren, Y. S. Zhao, and Y. Bai"
     title: "VCEBench: A Large-Scale Video-Centric Benchmark for Video Capsule Endoscopy Analysis"
     url: "https://arxiv.org/abs/2612.21658"
