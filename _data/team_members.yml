@@ -31,7 +31,7 @@
     - "M.S. in Actuarial Science, University of Connecticut (2022)"
     - "B.A. in Mathematics, Nazareth University (2020)"
   #email: 
-  researchgate: https://www.researchgate.net/scientific-contributions/Yunduan-Lou-2307953159
+  scholar: "#"
   research_interests: "Deep Learning, Model Compression, AI4Science"
 
 - name: "Jialin (Jaylen) Tang"
@@ -44,7 +44,6 @@
     - "B.M. in Information Management and Information Systems, Shandong University of Finance and Economics (2022)"
   #email: tjl_0516@csu.fullerton.edu
   scholar: https://scholar.google.com/citations?user=tOytfmwAAAAJ&hl=en
-  cv: https://jaylentang.github.io/
   research_interests: "Deep Learning, Image Processing, Vision Large Language Models, Diffusion"
 
 - name: "Xiangchen Li"
