@@ -269,7 +269,7 @@ permalink: /people/
 
 <ul class="team-people-list">
 {% for member in site.data.alumni %}
-  <li><strong>{{ member.name }}</strong>, {{ member.role }} at {{ member.organization }}, {{ member.location }}.</li>
+  <li><strong>{{ member.name }}</strong>, {% if member.degree %}{{ member.degree }}{% else %}{{ member.role }} at {{ member.organization }}, {{ member.location }}{% endif %}.</li>
 {% endfor %}
 </ul>
 

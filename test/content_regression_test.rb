@@ -110,7 +110,8 @@ class ContentRegressionTest < Minitest::Test
     assert_equal "Director, Intelligent Computing Joint Research Laboratory", pi[0].fetch("education").first
     assert_includes people, "## Principal Investigator"
     assert_equal "Giovanni Martinez", alumni.first.fetch("name")
-    assert_equal 9, alumni.length
+    assert_equal 10, alumni.length
+    assert_equal 1, alumni.count { |member| member["name"] == "Jiaqi Zhang" }
     refute alumni.any? { |member| member["name"] == "Abhishek Annadurai" }
     assert_equal 4, visitors.length
     assert_includes people, "site.data.alumni"
@@ -139,6 +140,7 @@ class ContentRegressionTest < Minitest::Test
 
     assert_equal "Research Assistant", abhishek.fetch("info")
     assert_equal "ms", abhishek.fetch("group")
+    refute students.any? { |member| member["name"] == "Jiaqi Zhang" }
     assert students.all? { |member| %w[phd ms].include?(member["group"]) }
     assert_includes people, 'member.group == "phd"'
     assert_includes people, 'member.group == "ms"'
