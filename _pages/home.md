@@ -35,4 +35,6 @@ The Intelligent Computing Joint Research Laboratory welcomes self-motivated stud
 
 In the <i>U.S. News &amp; World Report</i> 2027 Best Colleges rankings, the [University of California, Irvine (UCI)](https://engineering.uci.edu/news/2026/september/uci-places-eighth-nations-best-public-universities.php) ranks No. 8 among public universities and No. 34 among national universities. UCI's undergraduate programs rank No. 8 in software engineering, No. 25 in artificial intelligence, No. 28 in computer science and No. 42 in engineering among institutions that offer doctorates.
 
+[CSRankings](https://csrankings.org/#/fromyear/2016/toyear/2026/index?all&us) ranks UCI No. 22 in the United States across all computer science research areas, based on faculty publications at selected conferences from 2016 to 2026.
+
 [California State University, Fullerton (CSUF)](https://www.fullerton.edu/rankings/) ranks No. 8 nationally for social mobility.
