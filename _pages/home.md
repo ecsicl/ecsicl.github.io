@@ -31,9 +31,8 @@ Research in the laboratory focuses on 8 core topics: <br><br>
 
 The Intelligent Computing Joint Research Laboratory welcomes self-motivated students and scholars who are interested in pursuing graduate degrees (M.S. in Electrical Engineering, Computer Engineering, Mathematics, or Computer Science; Ph.D. in Computational Science) or conducting collaborative research. Visiting scholars are also welcome to inquire. If you are interested in working with our laboratory, please send your CV to ybai2 at uci dot edu.<br><br></h4>
 
-<h3 style="font-size: 1.1rem !important;">Note:</h3>
+<h3 style="font-size: 1.1rem !important;">University Rankings (2026&ndash;27)</h3>
 
-<h4 style="font-size: 0.95rem !important;">
-The University of California, Irvine (UCI), is a top-ranked public research university. In the U.S. News & World Report 2025-26 Best Colleges rankings, UCI is ranked No. 32 among national universities and No. 9 among public universities. Its undergraduate Computer Science and Engineering programs are ranked No. 25 and No. 35, respectively.<br><br>
-California State University, Fullerton (CSUF), is a leading public university in the California State University system. In the U.S. News & World Report 2026 rankings, CSUF is ranked No. 6 among Top Performers on Social Mobility.
-</h4>
+In the <i>U.S. News &amp; World Report</i> 2027 Best Colleges rankings, the [University of California, Irvine (UCI)](https://engineering.uci.edu/news/2026/september/uci-places-eighth-nations-best-public-universities.php) ranks No. 8 among public universities and No. 34 among national universities. UCI's undergraduate programs rank No. 8 in software engineering, No. 25 in artificial intelligence, No. 28 in computer science and No. 42 in engineering among institutions that offer doctorates.
+
+[California State University, Fullerton (CSUF)](https://www.fullerton.edu/rankings/) ranks No. 8 nationally for social mobility.

@@ -1,4 +1,5 @@
 require "minitest/autorun"
+require "date"
 require "yaml"
 
 class ContentRegressionTest < Minitest::Test
@@ -69,12 +70,13 @@ class ContentRegressionTest < Minitest::Test
 
   def test_news_leads_with_current_yu_bai_updates
     news = YAML.safe_load(read("_data/news.yml"))
+    dates = news.first(3).map { |item| Date.parse(item.fetch("date")) }
+    assert_equal dates.sort.reverse, dates
 
-    assert_equal [
-      "CSUF Students Use AI to Train a Robotic Dog for Real-World Applications",
-      "Engineering Students Earn Top Honors at International Research Competition",
-      "Yu Bai Promoted to Professor of Electrical and Computer Engineering"
-    ], news.first(3).map { |item| item.fetch("headline") }
+    oral = news.find { |item| item["link"] == "https://arxiv.org/abs/2612.21658" }
+    assert_equal Date.new(2026, 12, 23), Date.parse(oral.fetch("date"))
+    assert_match(/Shiyi Luo.*VCEBench.*oral presentation.*AAAI-27/i, oral.fetch("headline"))
+    assert news.any? { |item| item["link"] == "https://doi.org/10.1109/JSTARS.2026.3705708" }
   end
 
   def test_navigation_and_profile_links_are_labeled_correctly
@@ -201,6 +203,9 @@ class ContentRegressionTest < Minitest::Test
     footer = "#{config.fetch("affiliation")} #{config.fetch("location")}"
 
     assert_includes footer, "University of California, Irvine"
+    assert_includes footer, "The Henry Samueli School of Engineering"
+    assert_includes footer, "5200 Engineering Hall"
+    assert_includes footer, "Irvine, CA 92697-2700"
     refute_includes footer, "California State University, Fullerton"
   end
 end

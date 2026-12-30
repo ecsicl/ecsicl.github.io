@@ -13,13 +13,13 @@ url: "https://ecsicl.github.io"
 # Footer info
 affiliation: >
   Intelligent Computing Joint Research Laboratory<br/>
-  Department of Electrical Engineering and Computer Science<br/>
+  <a href="https://engineering.uci.edu/">The Henry Samueli School of Engineering</a><br/>
   University of California, Irvine
 
 location: >
   University of California, Irvine<br/>
-  260 Aldrich Hall<br/>
-  Irvine, CA 92697-1075
+  5200 Engineering Hall<br/>
+  Irvine, CA 92697-2700
 
 contact: >
   <a href="mailto:ybai2@uci.edu" title="Email the laboratory"><i class="fa fa-envelope fa-1x" aria-hidden="true"></i> Contact via email</a> <br/>
