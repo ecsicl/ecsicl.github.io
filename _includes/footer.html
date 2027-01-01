@@ -19,7 +19,13 @@
 		</div>
 	  </div>
 
-      <center><p>&copy {{ "now" | date: "%Y" }} {{site.title | escape }} </p></center>
+      <p class="text-center">&copy; <span id="copyright-year">{{ "now" | date: "%Y" }}</span> {{ site.title | escape }}</p>
+      <script>
+        document.getElementById("copyright-year").textContent = new Intl.DateTimeFormat("en-US", {
+          year: "numeric",
+          timeZone: "America/Los_Angeles"
+        }).format(new Date());
+      </script>
 	</div>
   </div>
 </div>
